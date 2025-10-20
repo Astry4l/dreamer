@@ -1,0 +1,7 @@
+project_id = "vjbcxpfyewyihqleppnr"
+
+[functions.send-access-request]
+verify_jwt = false
+
+[functions.send-contact]
+verify_jwt = false
