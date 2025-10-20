@@ -14,7 +14,7 @@ const MarketSection = () => {
           }
         });
       },
-      { threshold: 0.1 }
+      { threshold: 0.1 },
     );
 
     if (sectionRef.current) {
@@ -34,7 +34,9 @@ const MarketSection = () => {
         {/* Header */}
         <div className="flex items-center gap-4 mb-12 sm:mb-16">
           <div className="pulse-chip">
-            <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-pulse-500 text-white mr-2">04</span>
+            <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-pulse-500 text-white mr-2">
+              04
+            </span>
             <span>Marché</span>
           </div>
           <div className="flex-1 h-[1px] bg-gray-300"></div>
@@ -42,11 +44,14 @@ const MarketSection = () => {
 
         {/* Market Size Cards */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 mb-16">
-          <div className={`transform transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`} style={{ transitionDelay: '0.2s' }}>
+          <div
+            className={`transform transition-all duration-1000 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"}`}
+            style={{ transitionDelay: "0.2s" }}
+          >
             <div className="bg-white rounded-3xl shadow-elegant p-8 sm:p-10 border border-gray-100">
               <div className="text-center">
                 <h3 className="text-5xl sm:text-6xl font-display font-bold text-[#FE5C02] mb-4">593,61M$</h3>
-                <p className="text-xl font-display font-semibold text-gray-900 mb-4">Marché Mondial 2020</p>
+                <p className="text-xl font-display font-semibold text-gray-900 mb-4">Marché mondial 2020</p>
                 <p className="text-gray-700 leading-relaxed">
                   Marché de la reconstruction mammaire estimé à 593,61 millions USD en 2020
                 </p>
@@ -54,7 +59,10 @@ const MarketSection = () => {
             </div>
           </div>
 
-          <div className={`transform transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`} style={{ transitionDelay: '0.4s' }}>
+          <div
+            className={`transform transition-all duration-1000 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"}`}
+            style={{ transitionDelay: "0.4s" }}
+          >
             <div className="bg-white rounded-3xl shadow-elegant p-8 sm:p-10 border border-gray-100">
               <div className="text-center">
                 <h3 className="text-5xl sm:text-6xl font-display font-bold text-[#FE5C02] mb-4">945,27M$</h3>
@@ -69,12 +77,15 @@ const MarketSection = () => {
 
         {/* Market Opportunity */}
         <div className="max-w-4xl mx-auto mb-16">
-          <div className={`transform transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`} style={{ transitionDelay: '0.6s' }}>
+          <div
+            className={`transform transition-all duration-1000 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"}`}
+            style={{ transitionDelay: "0.6s" }}
+          >
             <div className="bg-gradient-to-r from-[#FE5C02]/5 to-[#FF8A50]/5 rounded-3xl p-8 sm:p-12 border border-[#FE5C02]/10">
               <h3 className="text-2xl sm:text-3xl font-display font-bold text-gray-900 mb-6 text-center">
-                Opportunité de Marché Exceptionnelle
+                Opportunité de marché exceptionnelle
               </h3>
-              
+
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
                 <div>
                   <div className="text-3xl font-display font-bold text-[#FE5C02] mb-2">2 Mds$</div>
@@ -95,12 +106,15 @@ const MarketSection = () => {
 
         {/* Projections Financières */}
         <div className="max-w-4xl mx-auto mb-16">
-          <div className={`transform transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`} style={{ transitionDelay: '0.8s' }}>
+          <div
+            className={`transform transition-all duration-1000 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"}`}
+            style={{ transitionDelay: "0.8s" }}
+          >
             <div className="bg-white rounded-3xl shadow-elegant p-8 sm:p-12 border border-gray-100">
               <h3 className="text-2xl sm:text-3xl font-display font-bold text-gray-900 mb-8 text-center">
-                Projections Financières
+                Projections financières
               </h3>
-              
+
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
                 <div className="p-6 bg-gradient-to-br from-[#FE5C02]/10 to-[#FF8A50]/10 rounded-2xl">
                   <div className="text-2xl font-display font-bold text-[#FE5C02] mb-2">Année 3</div>
@@ -108,7 +122,9 @@ const MarketSection = () => {
                 </div>
                 <div className="p-6 bg-gradient-to-br from-[#FE5C02]/10 to-[#FF8A50]/10 rounded-2xl">
                   <div className="text-2xl font-display font-bold text-[#FE5C02] mb-2">Année 5</div>
-                  <p className="text-gray-700 font-medium">Croissance exponentielle visée : 10M€ de chiffre d'affaires avec marge nette de 30 %</p>
+                  <p className="text-gray-700 font-medium">
+                    Croissance exponentielle visée : 10M€ de chiffre d'affaires avec marge nette de 30 %
+                  </p>
                 </div>
               </div>
             </div>
@@ -117,12 +133,15 @@ const MarketSection = () => {
 
         {/* Jalons Réglementaires */}
         <div className="max-w-4xl mx-auto">
-          <div className={`transform transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`} style={{ transitionDelay: '1s' }}>
+          <div
+            className={`transform transition-all duration-1000 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"}`}
+            style={{ transitionDelay: "1s" }}
+          >
             <div className="bg-gradient-to-r from-gray-50 to-gray-100 rounded-3xl p-8 sm:p-12 border border-gray-200">
               <h3 className="text-2xl sm:text-3xl font-display font-bold text-gray-900 mb-8 text-center">
-                Roadmap Réglementaire
+                Roadmap réglementaire
               </h3>
-              
+
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
                 <div className="p-6">
                   <div className="text-lg font-display font-bold text-gray-900 mb-2">Brevets</div>

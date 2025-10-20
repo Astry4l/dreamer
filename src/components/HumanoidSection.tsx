@@ -9,20 +9,22 @@ const HumanoidSection = () => {
 
   // More responsive timing function with shorter duration
   const cardStyle = {
-    height: '60vh',
-    maxHeight: '600px',
-    borderRadius: '20px',
-    transition: 'transform 0.5s cubic-bezier(0.19, 1, 0.22, 1), opacity 0.5s cubic-bezier(0.19, 1, 0.22, 1)',
-    willChange: 'transform, opacity'
+    height: "60vh",
+    maxHeight: "600px",
+    borderRadius: "20px",
+    transition: "transform 0.5s cubic-bezier(0.19, 1, 0.22, 1), opacity 0.5s cubic-bezier(0.19, 1, 0.22, 1)",
+    willChange: "transform, opacity",
   };
   useEffect(() => {
     // Create intersection observer to detect when section is in view
-    const observer = new IntersectionObserver(entries => {
-      const [entry] = entries;
-      setIsIntersecting(entry.isIntersecting);
-    }, {
-      threshold: 0.1
-    } // Start observing when 10% of element is visible
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const [entry] = entries;
+        setIsIntersecting(entry.isIntersecting);
+      },
+      {
+        threshold: 0.1,
+      }, // Start observing when 10% of element is visible
     );
     if (sectionRef.current) {
       observer.observe(sectionRef.current);
@@ -57,13 +59,13 @@ const HumanoidSection = () => {
         ticking.current = true;
       }
     };
-    window.addEventListener('scroll', handleScroll, {
-      passive: true
+    window.addEventListener("scroll", handleScroll, {
+      passive: true,
     });
     handleScroll(); // Initial calculation
 
     return () => {
-      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener("scroll", handleScroll);
       if (sectionRef.current) {
         observer.unobserve(sectionRef.current);
       }
@@ -74,112 +76,146 @@ const HumanoidSection = () => {
   const isFirstCardVisible = isIntersecting;
   const isSecondCardVisible = activeCardIndex >= 1;
   const isThirdCardVisible = activeCardIndex >= 2;
-  return <div ref={sectionRef} className="relative" style={{
-    height: '300vh'
-  }}>
-      <section className="w-full h-screen py-10 md:py-16 sticky top-0 overflow-hidden bg-white relative" id="why-humanoid">
+  return (
+    <div
+      ref={sectionRef}
+      className="relative"
+      style={{
+        height: "300vh",
+      }}
+    >
+      <section
+        className="w-full h-screen py-10 md:py-16 sticky top-0 overflow-hidden bg-white relative"
+        id="why-humanoid"
+      >
         {/* Smooth transition gradient from hero section */}
         <div className="absolute top-0 left-0 w-full h-20 md:h-24 bg-gradient-to-b from-transparent via-background/60 to-background pointer-events-none z-0 animate-fade-in"></div>
         <div className="container relative z-10 px-6 lg:px-8 mx-auto h-full flex flex-col">
           <div className="mb-4 md:mb-6">
             <div className="flex items-center gap-4 mb-4 md:mb-4 pt-8 sm:pt-6 md:pt-4">
-              <div className="pulse-chip opacity-0 animate-fade-in" style={{
-              animationDelay: "0.1s"
-            }}>
-                <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-pulse-500 text-white mr-2">02</span>
+              <div
+                className="pulse-chip opacity-0 animate-fade-in"
+                style={{
+                  animationDelay: "0.1s",
+                }}
+              >
+                <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-pulse-500 text-white mr-2">
+                  02
+                </span>
                 <span>Évolution</span>
               </div>
               <div className="flex-1 h-[1px] bg-gray-300 max-w-xs"></div>
             </div>
-            
+
             <h2 className="section-title text-3xl sm:text-4xl md:text-5xl font-display font-bold mb-2 md:mb-4">
-              Évolution Technologique
+              Évolution technologique
             </h2>
           </div>
-          
+
           <div ref={cardsContainerRef} className="relative flex-1 perspective-1000">
             {/* First Card */}
-            <div className={`absolute inset-0 overflow-hidden shadow-xl ${isFirstCardVisible ? 'animate-card-enter' : ''}`} style={{
-            ...cardStyle,
-            zIndex: 10,
-            transform: `translateY(${isFirstCardVisible ? '90px' : '200px'}) scale(0.9)`,
-            opacity: isFirstCardVisible ? 0.9 : 0
-          }}>
-              <div className="absolute inset-0 z-0 bg-gradient-to-b from-pulse-900/40 to-dark-900/80" style={{
-              backgroundImage: "url('/background-section1.png')",
-              backgroundSize: "cover",
-              backgroundPosition: "top center",
-              backgroundBlendMode: "overlay"
-            }}></div>
-              
+            <div
+              className={`absolute inset-0 overflow-hidden shadow-xl ${isFirstCardVisible ? "animate-card-enter" : ""}`}
+              style={{
+                ...cardStyle,
+                zIndex: 10,
+                transform: `translateY(${isFirstCardVisible ? "90px" : "200px"}) scale(0.9)`,
+                opacity: isFirstCardVisible ? 0.9 : 0,
+              }}
+            >
+              <div
+                className="absolute inset-0 z-0 bg-gradient-to-b from-pulse-900/40 to-dark-900/80"
+                style={{
+                  backgroundImage: "url('/background-section1.png')",
+                  backgroundSize: "cover",
+                  backgroundPosition: "top center",
+                  backgroundBlendMode: "overlay",
+                }}
+              ></div>
+
               <div className="absolute top-4 right-4 z-20">
                 <div className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-white/20 backdrop-blur-sm text-white">
-                  <span className="text-sm font-medium">Le Problème</span>
+                  <span className="text-sm font-bold">Le problème</span>
                 </div>
               </div>
-              
-              <div className="relative z-10 p-5 sm:p-6 md:p-8 h-full flex items-center">
-                <div className="max-w-lg">
-                  <h3 className="text-2xl sm:text-3xl md:text-4xl font-display text-white font-bold leading-tight mb-4">Plus de 2,5 millions de nouveaux cas de cancer du sein en 2024, avec 30% impliquant une mastectomie</h3>
-                </div>
-              </div>
-            </div>
-            
-            {/* Second Card */}
-            <div className={`absolute inset-0 overflow-hidden shadow-xl ${isSecondCardVisible ? 'animate-card-enter' : ''}`} style={{
-            ...cardStyle,
-            zIndex: 20,
-            transform: `translateY(${isSecondCardVisible ? activeCardIndex === 1 ? '55px' : '45px' : '200px'}) scale(0.95)`,
-            opacity: isSecondCardVisible ? 1 : 0,
-            pointerEvents: isSecondCardVisible ? 'auto' : 'none'
-          }}>
-              <div className="absolute inset-0 z-0 bg-gradient-to-b from-pulse-900/40 to-dark-900/80" style={{
-              backgroundImage: "url('/background-section2.png')",
-              backgroundSize: "cover",
-              backgroundPosition: "center",
-              backgroundBlendMode: "overlay"
-            }}></div>
-              
-              <div className="absolute top-4 right-4 z-20">
-                <div className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-white/20 backdrop-blur-sm text-white">
-                  <span className="text-sm font-medium">L'Innovation</span>
-                </div>
-              </div>
-              
+
               <div className="relative z-10 p-5 sm:p-6 md:p-8 h-full flex items-center">
                 <div className="max-w-lg">
                   <h3 className="text-2xl sm:text-3xl md:text-4xl font-display text-white font-bold leading-tight mb-4">
-                    DREAMER révolutionne la reconstruction avec une technologie brevetée non invasive
+                    Plus de 2,5 millions de nouveaux cas de cancer du sein en 2024, avec 30% impliquant une mastectomie
                   </h3>
                 </div>
               </div>
             </div>
-            
-            {/* Third Card */}
-            <div className={`absolute inset-0 overflow-hidden shadow-xl ${isThirdCardVisible ? 'animate-card-enter' : ''}`} style={{
-            ...cardStyle,
-            zIndex: 30,
-            transform: `translateY(${isThirdCardVisible ? activeCardIndex === 2 ? '15px' : '0' : '200px'}) scale(1)`,
-            opacity: isThirdCardVisible ? 1 : 0,
-            pointerEvents: isThirdCardVisible ? 'auto' : 'none'
-          }}>
-              <div className="absolute inset-0 z-0 bg-gradient-to-b from-pulse-900/40 to-dark-900/80" style={{
-              backgroundImage: "url('/background-section3.png')",
-              backgroundSize: "cover",
-              backgroundPosition: "bottom center",
-              backgroundBlendMode: "overlay"
-            }}></div>
-              
+
+            {/* Second Card */}
+            <div
+              className={`absolute inset-0 overflow-hidden shadow-xl ${isSecondCardVisible ? "animate-card-enter" : ""}`}
+              style={{
+                ...cardStyle,
+                zIndex: 20,
+                transform: `translateY(${isSecondCardVisible ? (activeCardIndex === 1 ? "55px" : "45px") : "200px"}) scale(0.95)`,
+                opacity: isSecondCardVisible ? 1 : 0,
+                pointerEvents: isSecondCardVisible ? "auto" : "none",
+              }}
+            >
+              <div
+                className="absolute inset-0 z-0 bg-gradient-to-b from-pulse-900/40 to-dark-900/80"
+                style={{
+                  backgroundImage: "url('/background-section2.png')",
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                  backgroundBlendMode: "overlay",
+                }}
+              ></div>
+
               <div className="absolute top-4 right-4 z-20">
                 <div className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-white/20 backdrop-blur-sm text-white">
-                  <span className="text-sm font-medium">L'Impact</span>
+                  <span className="text-sm font-bold">L'innovation</span>
                 </div>
               </div>
-              
+
               <div className="relative z-10 p-5 sm:p-6 md:p-8 h-full flex items-center">
                 <div className="max-w-lg">
                   <h3 className="text-2xl sm:text-3xl md:text-4xl font-display text-white font-bold leading-tight mb-4">
-                    Redonner un espoir et confiance aux femmes avec <span className="text-[#FC4D0A]">une solution accessible</span>
+                    DREAMER révolutionne la reconstruction avec une technologie brevetée non-invasive
+                  </h3>
+                </div>
+              </div>
+            </div>
+
+            {/* Third Card */}
+            <div
+              className={`absolute inset-0 overflow-hidden shadow-xl ${isThirdCardVisible ? "animate-card-enter" : ""}`}
+              style={{
+                ...cardStyle,
+                zIndex: 30,
+                transform: `translateY(${isThirdCardVisible ? (activeCardIndex === 2 ? "15px" : "0") : "200px"}) scale(1)`,
+                opacity: isThirdCardVisible ? 1 : 0,
+                pointerEvents: isThirdCardVisible ? "auto" : "none",
+              }}
+            >
+              <div
+                className="absolute inset-0 z-0 bg-gradient-to-b from-pulse-900/40 to-dark-900/80"
+                style={{
+                  backgroundImage: "url('/background-section3.png')",
+                  backgroundSize: "cover",
+                  backgroundPosition: "bottom center",
+                  backgroundBlendMode: "overlay",
+                }}
+              ></div>
+
+              <div className="absolute top-4 right-4 z-20">
+                <div className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-white/20 backdrop-blur-sm text-white">
+                  <span className="text-sm font-bold">L'impact</span>
+                </div>
+              </div>
+
+              <div className="relative z-10 p-5 sm:p-6 md:p-8 h-full flex items-center">
+                <div className="max-w-lg">
+                  <h3 className="text-2xl sm:text-3xl md:text-4xl font-display text-white font-bold leading-tight mb-4">
+                    Redonner espoir et confiance aux femmes avec{" "}
+                    <span className="text-[#FC4D0A]">une solution accessible</span>
                   </h3>
                 </div>
               </div>
@@ -187,6 +223,7 @@ const HumanoidSection = () => {
           </div>
         </div>
       </section>
-    </div>;
+    </div>
+  );
 };
 export default HumanoidSection;

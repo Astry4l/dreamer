@@ -145,10 +145,10 @@ const Hero = () => {
                   border: "1px solid white",
                 }}
               >
-                Parler Investissement
+                Découvrir la technologie
                 <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
               </a>
-              <a
+              {/*<a
                 href="#details"
                 className="flex items-center justify-center group w-full sm:w-auto text-center"
                 style={{
@@ -165,7 +165,7 @@ const Hero = () => {
               >
                 Demander le Deck
                 <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
-              </a>
+              </a>*/}
             </div>
           </div>
 

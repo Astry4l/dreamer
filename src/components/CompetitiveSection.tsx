@@ -16,115 +16,95 @@ const CompetitiveSection = () => {
       color: "from-blue-500 to-cyan-500",
       bgGradient: "from-blue-500/10 to-cyan-500/10",
       competitor: {
-        title: "Solutions Chirurgicales",
+        title: "Solutions chirurgicales",
         problems: [
           "Intervention lourde et risquée",
-          "Hospitalisation prolongée", 
+          "Hospitalisation prolongée",
           "Complications post-opératoires",
-          "Suivi médical intensif"
+          "Suivi médical intensif",
         ],
         score: "2/10",
-        risk: "Élevé"
+        risk: "Élevé",
       },
       dreamer: {
         title: "DREAMER",
-        advantages: [
-          "Solution 100% non invasive",
-          "Utilisation immédiate",
-          "Aucun risque médical", 
-          "Autonomie totale"
-        ],
+        advantages: ["Solution 100% non-invasive", "Utilisation immédiate", "Aucun risque médical", "Autonomie totale"],
         score: "10/10",
-        risk: "Nul"
-      }
+        risk: "Nul",
+      },
     },
     {
       id: 2,
-      category: "Expérience Utilisateur", 
+      category: "Expérience Utilisateur",
       icon: Heart,
       color: "from-pink-500 to-rose-500",
       bgGradient: "from-pink-500/10 to-rose-500/10",
       competitor: {
-        title: "Prothèses Classiques",
-        problems: [
-          "Inconfort quotidien",
-          "Poids et encombrement",
-          "Maintenance complexe",
-          "Résultat artificiel"
-        ],
+        title: "Prothèses classiques",
+        problems: ["Inconfort quotidien", "Poids et encombrement", "Maintenance complexe", "Résultat artificiel"],
         score: "3/10",
-        risk: "Moyen"
+        risk: "Moyen",
       },
       dreamer: {
         title: "DREAMER",
-        advantages: [
-          "Confort exceptionnel",
-          "Légèreté révolutionnaire", 
-          "Entretien minimal",
-          "Aspect ultra-naturel"
-        ],
+        advantages: ["Confort exceptionnel", "Légèreté révolutionnaire", "Entretien minimal", "Aspect ultra-naturel"],
         score: "10/10",
-        risk: "Nul"
-      }
+        risk: "Nul",
+      },
     },
     {
       id: 3,
       category: "Impact Économique",
       icon: TrendingUp,
-      color: "from-green-500 to-emerald-500", 
+      color: "from-green-500 to-emerald-500",
       bgGradient: "from-green-500/10 to-emerald-500/10",
       competitor: {
-        title: "Reconstruction Traditionnelle",
+        title: "Reconstruction traditionnelle",
         problems: [
           "Coûts médicaux élevés",
           "Arrêts de travail répétés",
           "Frais de suivi continus",
-          "Risque de reprises"
+          "Risque de reprises",
         ],
         score: "4/10",
-        risk: "Élevé"
+        risk: "Élevé",
       },
       dreamer: {
-        title: "DREAMER", 
-        advantages: [
-          "Investissement maîtrisé",
-          "Reprise d'activité immédiate",
-          "Suivi allégé",
-          "Solution pérenne"
-        ],
+        title: "DREAMER",
+        advantages: ["Investissement maîtrisé", "Reprise d'activité immédiate", "Suivi allégé", "Solution pérenne"],
         score: "9/10",
-        risk: "Faible"
-      }
+        risk: "Faible",
+      },
     },
     {
       id: 4,
       category: "Vision Long Terme",
       icon: Zap,
       color: "from-purple-500 to-indigo-500",
-      bgGradient: "from-purple-500/10 to-indigo-500/10", 
+      bgGradient: "from-purple-500/10 to-indigo-500/10",
       competitor: {
-        title: "Solutions Existantes",
+        title: "Solutions existantes",
         problems: [
           "Durabilité limitée",
-          "Évolutions technologiques lentes", 
+          "Évolutions technologiques lentes",
           "Approche standardisée",
-          "Innovation freinée"
+          "Innovation freinée",
         ],
         score: "3/10",
-        risk: "Moyen"
+        risk: "Moyen",
       },
       dreamer: {
         title: "DREAMER",
         advantages: [
           "Durabilité optimisée",
           "Innovation continue",
-          "Personnalisation avancée", 
-          "Évolution technologique"
+          "Personnalisation avancée",
+          "Évolution technologique",
         ],
         score: "10/10",
-        risk: "Nul"
-      }
-    }
+        risk: "Nul",
+      },
+    },
   ];
 
   useEffect(() => {
@@ -137,7 +117,7 @@ const CompetitiveSection = () => {
           }
         });
       },
-      { threshold: 0.1 }
+      { threshold: 0.1 },
     );
 
     if (sectionRef.current) {
@@ -180,46 +160,70 @@ const CompetitiveSection = () => {
   const { icon: IconComponent } = currentComparison;
 
   return (
-    <section ref={sectionRef} className="relative min-h-screen py-20 bg-gradient-to-br from-gray-900 via-slate-900 to-gray-900 overflow-hidden" id="competitive">
-      
+    <section
+      ref={sectionRef}
+      className="relative min-h-screen py-20 bg-gradient-to-br from-gray-900 via-slate-900 to-gray-900 overflow-hidden"
+      id="competitive"
+    >
       {/* Premium background elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gradient-to-r from-primary/10 to-purple-500/10 rounded-full blur-3xl animate-pulse opacity-70"></div>
-        <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-gradient-to-r from-pink-500/10 to-primary/10 rounded-full blur-3xl animate-pulse opacity-70" style={{ animationDelay: '2s' }}></div>
-        
+        <div
+          className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-gradient-to-r from-pink-500/10 to-primary/10 rounded-full blur-3xl animate-pulse opacity-70"
+          style={{ animationDelay: "2s" }}
+        ></div>
+
         {/* Subtle grid pattern */}
-        <div className="absolute inset-0 opacity-5" style={{
-          backgroundImage: `radial-gradient(circle at 2px 2px, rgba(255,255,255,0.15) 1px, transparent 0)`,
-          backgroundSize: '40px 40px'
-        }}></div>
-        
+        <div
+          className="absolute inset-0 opacity-5"
+          style={{
+            backgroundImage: `radial-gradient(circle at 2px 2px, rgba(255,255,255,0.15) 1px, transparent 0)`,
+            backgroundSize: "40px 40px",
+          }}
+        ></div>
+
         {/* Premium floating particles */}
-        <div className="absolute top-20 left-1/3 w-2 h-2 bg-primary/40 rounded-full animate-ping" style={{ animationDelay: '0.5s', animationDuration: '4s' }}></div>
-        <div className="absolute top-1/3 right-1/4 w-1 h-1 bg-purple-400/60 rounded-full animate-ping" style={{ animationDelay: '2s', animationDuration: '5s' }}></div>
-        <div className="absolute bottom-1/3 left-1/5 w-1.5 h-1.5 bg-pink-400/50 rounded-full animate-ping" style={{ animationDelay: '3s', animationDuration: '3.5s' }}></div>
+        <div
+          className="absolute top-20 left-1/3 w-2 h-2 bg-primary/40 rounded-full animate-ping"
+          style={{ animationDelay: "0.5s", animationDuration: "4s" }}
+        ></div>
+        <div
+          className="absolute top-1/3 right-1/4 w-1 h-1 bg-purple-400/60 rounded-full animate-ping"
+          style={{ animationDelay: "2s", animationDuration: "5s" }}
+        ></div>
+        <div
+          className="absolute bottom-1/3 left-1/5 w-1.5 h-1.5 bg-pink-400/50 rounded-full animate-ping"
+          style={{ animationDelay: "3s", animationDuration: "3.5s" }}
+        ></div>
       </div>
 
       <div className="container px-6 lg:px-8 mx-auto relative z-10">
-        
         {/* Refined Header */}
         <div className="text-center mb-16">
           <div className="pulse-chip mx-auto mb-8 bg-white/5 backdrop-blur-md border-white/10 text-white hover:bg-white/10 transition-all duration-500">
-            <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-primary text-white mr-2">05</span>
-            <span>Avantage Concurrentiel</span>
+            <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-primary text-white mr-2">
+              05
+            </span>
+            <span>Avantages concurrentiels</span>
           </div>
-          
-          <h2 className={`text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-white mb-6 transition-all duration-1000 ${
-            isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-          }`}>
-            DREAMER Redéfinit
+
+          <h2
+            className={`text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-white mb-6 transition-all duration-1000 ${
+              isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            DREAMER redéfinit
             <span className="block bg-gradient-to-r from-primary to-pink-500 bg-clip-text text-transparent">
-              Les Standards
+              les standards
             </span>
           </h2>
-          
-          <p className={`text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed transition-all duration-1000 ${
-            isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-          }`} style={{ transitionDelay: '0.2s' }}>
+
+          <p
+            className={`text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed transition-all duration-1000 ${
+              isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+            style={{ transitionDelay: "0.2s" }}
+          >
             Une comparaison objective révèle la supériorité technologique et humaine de notre approche révolutionnaire
           </p>
         </div>
@@ -236,17 +240,19 @@ const CompetitiveSection = () => {
                 onMouseLeave={() => setHoveredCard(null)}
                 className={`group relative px-6 py-4 rounded-2xl font-medium transition-all duration-500 transform hover:scale-105 hover:-translate-y-1 ${
                   activeComparison === index
-                    ? 'bg-gradient-to-r from-primary to-primary/80 text-white shadow-2xl shadow-primary/25'
-                    : 'bg-white/5 text-gray-300 hover:bg-white/10 backdrop-blur-md border border-white/10 hover:border-white/20'
+                    ? "bg-gradient-to-r from-primary to-primary/80 text-white shadow-2xl shadow-primary/25"
+                    : "bg-white/5 text-gray-300 hover:bg-white/10 backdrop-blur-md border border-white/10 hover:border-white/20"
                 }`}
               >
                 <div className="flex items-center gap-3">
-                  <CategoryIcon className={`w-5 h-5 transition-all duration-300 ${
-                    activeComparison === index ? 'text-white' : 'text-primary'
-                  } ${hoveredCard === index ? 'scale-110 rotate-12' : ''}`} />
+                  <CategoryIcon
+                    className={`w-5 h-5 transition-all duration-300 ${
+                      activeComparison === index ? "text-white" : "text-primary"
+                    } ${hoveredCard === index ? "scale-110 rotate-12" : ""}`}
+                  />
                   <span className="text-sm lg:text-base">{comparison.category}</span>
                 </div>
-                
+
                 {activeComparison === index && (
                   <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-primary/20 to-primary/10 animate-pulse -z-10"></div>
                 )}
@@ -257,33 +263,32 @@ const CompetitiveSection = () => {
 
         {/* Premium Comparison Display */}
         <div className="max-w-7xl mx-auto">
-          
           {/* Category Header */}
-          <div className={`text-center mb-12 transition-all duration-700 ${
-            isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
-          }`}>
+          <div
+            className={`text-center mb-12 transition-all duration-700 ${
+              isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+            }`}
+          >
             <div className="flex items-center justify-center gap-4 mb-6">
               <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${currentComparison.color} p-4 shadow-2xl`}>
                 <IconComponent className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-3xl font-display font-bold text-white">
-                {currentComparison.category}
-              </h3>
+              <h3 className="text-3xl font-display font-bold text-white">{currentComparison.category}</h3>
             </div>
           </div>
 
           {/* Comparison Cards - Clean Layout */}
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 mb-16">
-            
             {/* Competitor Card */}
-            <div className={`group transition-all duration-700 ${
-              isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-4'
-            }`} style={{ transitionDelay: '0.3s' }}>
+            <div
+              className={`group transition-all duration-700 ${
+                isVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-4"
+              }`}
+              style={{ transitionDelay: "0.3s" }}
+            >
               <div className="relative h-full">
-                
                 {/* Clean glass card */}
                 <div className="relative bg-gradient-to-br from-red-900/15 to-red-800/10 backdrop-blur-xl border border-red-500/20 rounded-3xl p-8 h-full group-hover:border-red-500/30 transition-all duration-300">
-                  
                   {/* Header */}
                   <div className="relative z-10 text-center mb-8">
                     <div className="w-20 h-20 bg-gradient-to-br from-red-500 to-red-600 rounded-2xl mx-auto mb-4 flex items-center justify-center shadow-xl">
@@ -301,11 +306,11 @@ const CompetitiveSection = () => {
                       </span>
                     </div>
                   </div>
-                  
+
                   {/* Problems list */}
                   <div className="relative z-10 space-y-4 mb-8">
                     {currentComparison.competitor.problems.map((problem, index) => (
-                      <div 
+                      <div
                         key={index}
                         className="flex items-start gap-4 animate-fade-in"
                         style={{ animationDelay: `${index * 0.1}s` }}
@@ -317,7 +322,7 @@ const CompetitiveSection = () => {
                       </div>
                     ))}
                   </div>
-                  
+
                   {/* Status indicator */}
                   <div className="relative z-10 p-4 bg-red-500/10 border border-red-500/30 rounded-xl text-center">
                     <p className="text-red-400 font-medium flex items-center justify-center gap-2">
@@ -329,20 +334,21 @@ const CompetitiveSection = () => {
               </div>
             </div>
 
-            {/* DREAMER Card */}  
-            <div className={`group transition-all duration-700 ${
-              isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-4'
-            }`} style={{ transitionDelay: '0.5s' }}>
+            {/* DREAMER Card */}
+            <div
+              className={`group transition-all duration-700 ${
+                isVisible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-4"
+              }`}
+              style={{ transitionDelay: "0.5s" }}
+            >
               <div className="relative h-full">
-                
                 {/* Clean glass card with DREAMER branding */}
                 <div className="relative bg-gradient-to-br from-primary/20 to-primary/10 backdrop-blur-xl border border-primary/30 rounded-3xl p-8 h-full group-hover:border-primary/50 transition-all duration-300 group-hover:shadow-xl group-hover:shadow-primary/10">
-                  
                   {/* Success indicator */}
                   <div className="absolute -top-2 -right-2 w-8 h-8 bg-gradient-to-br from-green-400 to-green-500 rounded-full flex items-center justify-center shadow-lg">
                     <div className="text-white text-sm font-bold">✓</div>
                   </div>
-                  
+
                   {/* Header */}
                   <div className="relative z-10 text-center mb-8">
                     <div className="w-20 h-20 bg-gradient-to-br from-primary to-primary/80 rounded-2xl mx-auto mb-4 flex items-center justify-center shadow-xl group-hover:scale-105 transition-transform duration-300">
@@ -360,11 +366,11 @@ const CompetitiveSection = () => {
                       </span>
                     </div>
                   </div>
-                  
+
                   {/* Advantages list */}
                   <div className="relative z-10 space-y-4 mb-8">
                     {currentComparison.dreamer.advantages.map((advantage, index) => (
-                      <div 
+                      <div
                         key={index}
                         className="flex items-start gap-4 animate-fade-in"
                         style={{ animationDelay: `${index * 0.1}s` }}
@@ -376,7 +382,7 @@ const CompetitiveSection = () => {
                       </div>
                     ))}
                   </div>
-                  
+
                   {/* Status indicator */}
                   <div className="relative z-10 p-4 bg-green-500/10 border border-green-500/30 rounded-xl text-center">
                     <p className="text-green-400 font-medium flex items-center justify-center gap-2">
@@ -395,10 +401,10 @@ const CompetitiveSection = () => {
               <div className="w-20 h-20 bg-gradient-to-br from-slate-800 to-slate-900 border-2 border-primary/50 rounded-2xl flex items-center justify-center shadow-xl backdrop-blur-sm transition-all duration-500 group-hover:border-primary group-hover:scale-105">
                 <span className="text-white font-bold text-xl tracking-wider">VS</span>
               </div>
-              
+
               {/* Subtle pulse effect - only on hover */}
               <div className="absolute inset-0 rounded-2xl bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              
+
               {/* Clean border glow */}
               <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 to-purple-500/20 rounded-2xl blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10"></div>
             </div>
@@ -410,9 +416,9 @@ const CompetitiveSection = () => {
               <button
                 key={index}
                 className={`relative w-4 h-4 rounded-full transition-all duration-300 hover:scale-110 ${
-                  activeComparison === index 
-                    ? 'bg-primary shadow-lg shadow-primary/30' 
-                    : 'bg-white/30 hover:bg-white/50'
+                  activeComparison === index
+                    ? "bg-primary shadow-lg shadow-primary/30"
+                    : "bg-white/30 hover:bg-white/50"
                 }`}
                 onClick={() => handleManualComparisonChange(index)}
               >
@@ -424,23 +430,23 @@ const CompetitiveSection = () => {
           </div>
 
           {/* Premium Call to Action */}
-          <div className={`text-center mt-20 transition-all duration-1000 ${
-            isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-          }`} style={{ transitionDelay: '1s' }}>
+          <div
+            className={`text-center mt-20 transition-all duration-1000 ${
+              isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+            style={{ transitionDelay: "1s" }}
+          >
             <div className="relative bg-gradient-to-r from-primary/10 to-purple-500/10 backdrop-blur-xl border border-primary/20 rounded-3xl p-10 max-w-4xl mx-auto group hover:border-primary/30 transition-all duration-500">
-              
               {/* Background glow */}
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-purple-500/5 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              
+
               <div className="relative z-10">
-                <h3 className="text-3xl font-display font-bold text-white mb-6">
-                  La Différence DREAMER
-                </h3>
+                <h3 className="text-3xl font-display font-bold text-white mb-6">La différence DREAMER</h3>
                 <p className="text-gray-300 text-xl mb-8 leading-relaxed max-w-3xl mx-auto">
-                  Chaque aspect de DREAMER a été conçu pour surpasser les limitations des solutions actuelles. 
+                  Chaque aspect de DREAMER a été conçu pour surpasser les limitations des solutions actuelles.
                   L'innovation au service de l'excellence médicale.
                 </p>
-                
+
                 {/* Statistics */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
                   <div className="text-center">
@@ -453,15 +459,15 @@ const CompetitiveSection = () => {
                   </div>
                   <div className="text-center">
                     <div className="text-3xl font-bold text-green-400 mb-2">+300%</div>
-                    <div className="text-gray-400 text-sm">Supériorité Technique</div>
+                    <div className="text-gray-400 text-sm">Supériorité technique</div>
                   </div>
                 </div>
-                
-                <a 
+
+                <a
                   href="#technology"
                   className="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-primary to-primary/80 text-white font-semibold rounded-2xl hover:from-primary/90 hover:to-primary transition-all duration-300 transform hover:scale-105 shadow-2xl shadow-primary/25 cursor-pointer"
                 >
-                  <span>Découvrir la Technologie</span>
+                  <span>Découvrir la technologie</span>
                   <ChevronRight className="w-5 h-5" />
                 </a>
               </div>
